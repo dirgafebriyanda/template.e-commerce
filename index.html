@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase | Your Premium Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2563eb",
+              secondary: "#475569",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .transition-all {
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-all"
+  >
+    <nav class="sticky top-0 z-50 bg-white dark:bg-gray-800 shadow-md">
+      <div class="container mx-auto px-4 py-3">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <a
+            href="#"
+            class="text-2xl font-bold text-primary flex items-center gap-2"
+          >
+            <i class="fas fa-shopping-bag"></i> ShopEase
+          </a>
+
+          <div class="flex-1 max-w-xl order-3 md:order-2 w-full">
+            <div class="relative">
+              <input
+                type="text"
+                placeholder="Search for products, brands..."
+                class="w-full px-4 py-2 border rounded-full bg-gray-100 dark:bg-gray-700 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary"
+              />
+              <button class="absolute right-3 top-2.5 text-gray-500">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-6 order-2 md:order-3">
+            <div class="hidden lg:flex gap-6 font-medium">
+              <a href="#" class="hover:text-primary">Home</a>
+              <a href="#" class="hover:text-primary">Categories</a>
+              <a href="#" class="hover:text-primary">Deals</a>
+            </div>
+            <div class="flex items-center gap-5 text-xl">
+              <button id="darkModeToggle" class="hover:text-primary">
+                <i class="fas fa-moon"></i>
+              </button>
+              <a href="#" class="hover:text-primary relative">
+                <i class="fas fa-heart"></i>
+                <span
+                  class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full h-4 w-4 flex items-center justify-center"
+                  >2</span
+                >
+              </a>
+              <a href="#" class="hover:text-primary relative">
+                <i class="fas fa-shopping-cart"></i>
+                <span
+                  class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full h-4 w-4 flex items-center justify-center"
+                  >3</span
+                >
+              </a>
+              <a href="#" class="hover:text-primary"
+                ><i class="fas fa-user-circle"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="relative h-[500px] flex items-center bg-cover bg-center"
+      style="
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)
+          ),
+          url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=1470');
+      "
+    >
+      <div class="container mx-auto px-4">
+        <div class="max-w-xl text-white">
+          <h1 class="text-5xl font-extrabold mb-4">Big Summer Sale 50% Off</h1>
+          <p class="text-lg mb-8">
+            Upgrade your lifestyle with the latest gadgets and fashion trends.
+            Quality guaranteed.
+          </p>
+          <a
+            href="#products"
+            class="bg-primary hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-bold transition-all inline-block"
+            >Shop Now</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white dark:bg-gray-800">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-10 text-center">Shop by Category</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div
+            class="group cursor-pointer text-center p-6 border dark:border-gray-700 rounded-xl hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all"
+            >
+              <i class="fas fa-laptop text-2xl text-primary"></i>
+            </div>
+            <h3 class="font-bold">Electronics</h3>
+          </div>
+          <div
+            class="group cursor-pointer text-center p-6 border dark:border-gray-700 rounded-xl hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-pink-100 dark:bg-pink-900 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all"
+            >
+              <i class="fas fa-tshirt text-2xl text-pink-500"></i>
+            </div>
+            <h3 class="font-bold">Fashion</h3>
+          </div>
+          <div
+            class="group cursor-pointer text-center p-6 border dark:border-gray-700 rounded-xl hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all"
+            >
+              <i class="fas fa-couch text-2xl text-green-500"></i>
+            </div>
+            <h3 class="font-bold">Home & Living</h3>
+          </div>
+          <div
+            class="group cursor-pointer text-center p-6 border dark:border-gray-700 rounded-xl hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-100 dark:bg-orange-900 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all"
+            >
+              <i class="fas fa-dumbbell text-2xl text-orange-500"></i>
+            </div>
+            <h3 class="font-bold">Sports</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="py-16 container mx-auto px-4">
+      <div class="flex justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold">Featured Products</h2>
+        <a href="#" class="text-primary font-semibold hover:underline"
+          >View All</a
+        >
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
+      >
+        <div
+          class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all relative group"
+        >
+          <button
+            class="absolute top-4 right-4 z-10 p-2 bg-white/80 dark:bg-gray-700/80 rounded-full hover:text-red-500"
+          >
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="h-64 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600"
+              alt="Headphones"
+              class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <p class="text-xs text-gray-500 uppercase mb-1">Electronics</p>
+            <h3 class="font-bold text-lg mb-2">Wireless Headphones</h3>
+            <div class="flex text-yellow-400 text-sm mb-3">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star-half-alt"></i>
+              <span class="text-gray-400 ml-2">(124)</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-xl font-bold text-primary">$49.99</span>
+              <button
+                class="bg-gray-100 dark:bg-gray-700 p-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-all"
+              >
+                <i class="fas fa-cart-plus mr-2"></i>Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all relative group"
+        >
+          <button
+            class="absolute top-4 right-4 z-10 p-2 bg-white/80 dark:bg-gray-700/80 rounded-full hover:text-red-500"
+          >
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="h-64 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=600"
+              alt="Watch"
+              class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <p class="text-xs text-gray-500 uppercase mb-1">Accessories</p>
+            <h3 class="font-bold text-lg mb-2">Smart Watch Series 5</h3>
+            <div class="flex text-yellow-400 text-sm mb-3">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+              <span class="text-gray-400 ml-2">(89)</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-xl font-bold text-primary">$199.00</span>
+              <button
+                class="bg-gray-100 dark:bg-gray-700 p-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-all"
+              >
+                <i class="fas fa-cart-plus mr-2"></i>Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all relative group"
+        >
+          <button
+            class="absolute top-4 right-4 z-10 p-2 bg-white/80 dark:bg-gray-700/80 rounded-full hover:text-red-500"
+          >
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="h-64 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=600"
+              alt="Backpack"
+              class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <p class="text-xs text-gray-500 uppercase mb-1">Travel</p>
+            <h3 class="font-bold text-lg mb-2">Minimalist Backpack</h3>
+            <div class="flex text-yellow-400 text-sm mb-3">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="far fa-star"></i>
+              <span class="text-gray-400 ml-2">(45)</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-xl font-bold text-primary">$75.00</span>
+              <button
+                class="bg-gray-100 dark:bg-gray-700 p-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-all"
+              >
+                <i class="fas fa-cart-plus mr-2"></i>Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all relative group"
+        >
+          <button
+            class="absolute top-4 right-4 z-10 p-2 bg-white/80 dark:bg-gray-700/80 rounded-full hover:text-red-500"
+          >
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="h-64 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600"
+              alt="Shoes"
+              class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <p class="text-xs text-gray-500 uppercase mb-1">Sports</p>
+            <h3 class="font-bold text-lg mb-2">Running Shoes Pro</h3>
+            <div class="flex text-yellow-400 text-sm mb-3">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+              <span class="text-gray-400 ml-2">(210)</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-xl font-bold text-primary">$120.00</span>
+              <button
+                class="bg-gray-100 dark:bg-gray-700 p-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-all"
+              >
+                <i class="fas fa-cart-plus mr-2"></i>Add
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="my-16 bg-gradient-to-r from-blue-600 to-indigo-700 py-12">
+      <div
+        class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-white"
+      >
+        <div class="mb-6 md:mb-0">
+          <h2 class="text-3xl font-bold mb-2">Limited Time Offer!</h2>
+          <p class="text-blue-100">Flash sale ends in:</p>
+          <div class="flex gap-4 mt-4">
+            <div class="bg-white/20 p-3 rounded text-center min-w-[70px]">
+              <span class="block text-2xl font-bold">12</span>
+              <span class="text-xs uppercase">Hrs</span>
+            </div>
+            <div class="bg-white/20 p-3 rounded text-center min-w-[70px]">
+              <span class="block text-2xl font-bold">45</span>
+              <span class="text-xs uppercase">Min</span>
+            </div>
+            <div class="bg-white/20 p-3 rounded text-center min-w-[70px]">
+              <span class="block text-2xl font-bold">30</span>
+              <span class="text-xs uppercase">Sec</span>
+            </div>
+          </div>
+        </div>
+        <button
+          class="bg-white text-blue-700 px-10 py-4 rounded-full font-bold hover:scale-105 transition-all"
+        >
+          Grab Deal Now
+        </button>
+      </div>
+    </section>
+
+    <section class="py-16 container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="flex items-center gap-4">
+          <i class="fas fa-shipping-fast text-4xl text-primary"></i>
+          <div>
+            <h4 class="font-bold">Free Shipping</h4>
+            <p class="text-sm text-gray-500">On all orders over $99</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <i class="fas fa-shield-alt text-4xl text-primary"></i>
+          <div>
+            <h4 class="font-bold">Secure Payment</h4>
+            <p class="text-sm text-gray-500">100% protected checkout</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <i class="fas fa-undo text-4xl text-primary"></i>
+          <div>
+            <h4 class="font-bold">Easy Returns</h4>
+            <p class="text-sm text-gray-500">30-day money back policy</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <i class="fas fa-headset text-4xl text-primary"></i>
+          <div>
+            <h4 class="font-bold">24/7 Support</h4>
+            <p class="text-sm text-gray-500">Dedicated help center</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-gray-100 dark:bg-gray-800">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-10 text-center">
+          What Our Customers Say
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white dark:bg-gray-700 p-8 rounded-2xl shadow-sm">
+            <div class="flex text-yellow-400 mb-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="italic mb-6">
+              "Fast shipping and the product quality exceeded my expectations.
+              Will definitely shop here again!"
+            </p>
+            <div class="flex items-center gap-3">
+              <img
+                src="https://i.pravatar.cc/150?u=1"
+                class="w-10 h-10 rounded-full"
+              />
+              <span class="font-bold">Sarah Jenkins</span>
+            </div>
+          </div>
+          <div class="bg-white dark:bg-gray-700 p-8 rounded-2xl shadow-sm">
+            <div class="flex text-yellow-400 mb-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="italic mb-6">
+              "The dark mode on the site looks great. The checkout process was
+              smooth and secure."
+            </p>
+            <div class="flex items-center gap-3">
+              <img
+                src="https://i.pravatar.cc/150?u=2"
+                class="w-10 h-10 rounded-full"
+              />
+              <span class="font-bold">Marcus Thorne</span>
+            </div>
+          </div>
+          <div class="bg-white dark:bg-gray-700 p-8 rounded-2xl shadow-sm">
+            <div class="flex text-yellow-400 mb-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="italic mb-6">
+              "Excellent customer support. They helped me with my return
+              immediately. High professional standards."
+            </p>
+            <div class="flex items-center gap-3">
+              <img
+                src="https://i.pravatar.cc/150?u=3"
+                class="w-10 h-10 rounded-full"
+              />
+              <span class="font-bold">Elena Rodriguez</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-white dark:bg-gray-900 pt-16 pb-8 border-t dark:border-gray-800"
+    >
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+          <div class="col-span-1 md:col-span-1">
+            <a
+              href="#"
+              class="text-2xl font-bold text-primary flex items-center gap-2 mb-6"
+            >
+              <i class="fas fa-shopping-bag"></i> ShopEase
+            </a>
+            <p class="text-gray-500 mb-6">
+              Your one-stop destination for premium goods and unbeatable deals.
+            </p>
+            <div class="flex gap-4 text-xl">
+              <a href="#" class="text-gray-400 hover:text-primary"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="text-gray-400 hover:text-primary"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-gray-400 hover:text-primary"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold mb-6">Quick Links</h4>
+            <ul class="space-y-4 text-gray-500">
+              <li><a href="#" class="hover:text-primary">About Us</a></li>
+              <li><a href="#" class="hover:text-primary">Contact</a></li>
+              <li><a href="#" class="hover:text-primary">Privacy Policy</a></li>
+              <li>
+                <a href="#" class="hover:text-primary">Terms & Conditions</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-6">Customer Service</h4>
+            <ul class="space-y-4 text-gray-500">
+              <li><a href="#" class="hover:text-primary">Shipping Info</a></li>
+              <li>
+                <a href="#" class="hover:text-primary">Returns & Refunds</a>
+              </li>
+              <li><a href="#" class="hover:text-primary">FAQ</a></li>
+              <li><a href="#" class="hover:text-primary">Track Order</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-6">Accepted Payments</h4>
+            <div class="flex gap-4 text-3xl text-gray-400">
+              <i class="fab fa-cc-visa"></i>
+              <i class="fab fa-cc-mastercard"></i>
+              <i class="fab fa-cc-paypal"></i>
+              <i class="fab fa-cc-apple-pay"></i>
+            </div>
+          </div>
+        </div>
+        <div
+          class="text-center border-t dark:border-gray-800 pt-8 text-gray-500 text-sm"
+        >
+          <p>&copy; 2024 ShopEase E-Commerce. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const darkModeToggle = document.getElementById("darkModeToggle");
+      const icon = darkModeToggle.querySelector("i");
+
+      // Check for saved theme preference
+      if (
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        document.documentElement.classList.add("dark");
+        icon.classList.replace("fa-moon", "fa-sun");
+      }
+
+      darkModeToggle.addEventListener("click", () => {
+        if (document.documentElement.classList.contains("dark")) {
+          document.documentElement.classList.remove("dark");
+          localStorage.setItem("theme", "light");
+          icon.classList.replace("fa-sun", "fa-moon");
+        } else {
+          document.documentElement.classList.add("dark");
+          localStorage.setItem("theme", "dark");
+          icon.classList.replace("fa-moon", "fa-sun");
+        }
+      });
+    </script>
+  </body>
+</html>
